@@ -2,14 +2,14 @@
   "version": 2,
   "builds": [
     {
-      "src": "api/hello.js",
+      "src": "api/api_hello.js",
       "use": "@vercel/node"
     }
   ],
   "routes": [
     {
-      "src": "/(.*)",
-      "dest": "api/hello.js"
+      "src":  "/(.*)",
+      "dest": "api/api_hello. js"
     }
   ]
 }
